@@ -42,14 +42,14 @@ export default function RootLayout({ children }) {
 				baseTheme: dark,
 			}}
 		>
-			<html lang='uz' suppressHydrationWarning>
+			<html lang='en' suppressHydrationWarning>
 				<head>
 					<link rel='icon' href='/logo-single.png' sizes='any' />
 				</head>
 				<body className={`${inter.className}`}>
 					<ThemeProvider
 						attribute='class'
-						defaultTheme='dark'
+						defaultTheme='system'
 						enableSystem
 						disableTransitionOnChange
 					>
@@ -57,8 +57,8 @@ export default function RootLayout({ children }) {
 						<main className='min-h-screen'>{children}</main>
 						<Toaster richColors />
 
-						<footer className='bg-muted/50 py-12'>
-							<div className='container mx-auto px-4 text-center text-gray-200'>
+						<footer className='bg-white py-12'>
+							<div className='container mx-auto px-4 text-center text-gray-800'>
 								<p>Made by ilonia team</p>
 							</div>
 						</footer>

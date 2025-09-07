@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
+import { ModeToggle } from './mode-toogle'
 import { Badge } from './ui/badge'
 import { Button } from './ui/button'
 
@@ -34,6 +35,10 @@ export default async function Header() {
 
 				{/* Action Buttons */}
 				<div className='flex items-center space-x-2'>
+					{/* toggle */}
+					<div>
+						<ModeToggle />
+					</div>
 					<SignedIn>
 						{/* Admin Links */}
 						{user?.role === 'ADMIN' && (
@@ -104,7 +109,7 @@ export default async function Header() {
 						<Link href={user?.role === 'PATIENT' ? '/pricing' : '/doctor'}>
 							<Badge
 								variant='outline'
-								className='h-9 bg-emerald-900/20 border-emerald-700/30 px-3 py-1 flex items-center gap-2'
+								className='h-9 border-emerald-700/30 px-3 py-1 flex items-center gap-2'
 							>
 								<CreditCard className='h-3.5 w-3.5 text-emerald-400' />
 								<span className='text-emerald-400'>
