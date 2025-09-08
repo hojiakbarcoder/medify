@@ -85,7 +85,7 @@ export default function Home() {
 									<div className='bg-emerald-900/20 p-3 rounded-lg w-fit mb-4'>
 										{feature.icon}
 									</div>
-									<CardTitle className='text-xl font-semibold text-white'>
+									<CardTitle className='text-xl font-semibold'>
 										{feature.title}
 									</CardTitle>
 								</CardHeader>
@@ -108,7 +108,7 @@ export default function Home() {
 						>
 							Affordable Healthcare
 						</Badge>
-						<h2 className='text-3xl md:text-4xl font-bold text-white mb-4'>
+						<h2 className='text-3xl md:text-4xl font-bold mb-4'>
 							Consultation Packages
 						</h2>
 						<p className='text-muted-foreground text-lg max-w-2xl mx-auto'>
@@ -124,7 +124,7 @@ export default function Home() {
 						{/* Description */}
 						<Card className='mt-12 bg-muted/20 border-emerald-900/30'>
 							<CardHeader>
-								<CardTitle className='text-xl font-semibold text-white flex items-center'>
+								<CardTitle className='text-xl font-semibold flex items-center'>
 									<Stethoscope className='h-5 w-5 mr-2 text-emerald-400' />
 									How Our Credit System Works
 								</CardTitle>
@@ -172,7 +172,7 @@ export default function Home() {
 						>
 							Success Stories
 						</Badge>
-						<h2 className='text-3xl md:text-4xl font-bold text-white mb-4'>
+						<h2 className='text-3xl md:text-4xl font-bold mb-4'>
 							What Our Users Say
 						</h2>
 						<p className='text-muted-foreground text-lg max-w-2xl mx-auto'>
@@ -194,9 +194,7 @@ export default function Home() {
 											</span>
 										</div>
 										<div>
-											<h4 className='font-semibold text-white'>
-												{testimonial.name}
-											</h4>
+											<h4 className='font-semibold'>{testimonial.name}</h4>
 											<p className='text-sm text-muted-foreground'>
 												{testimonial.role}
 											</p>
@@ -218,7 +216,7 @@ export default function Home() {
 					<Card className='bg-gradient-to-r from-emerald-900/30 to-emerald-950/20 border-emerald-800/20'>
 						<CardContent className='p-8 md:p-12 lg:p-16 relative overflow-hidden'>
 							<div className='max-w-2xl relative z-10'>
-								<h2 className='text-3xl md:text-4xl font-bold text-white mb-6'>
+								<h2 className='text-3xl md:text-4xl font-bold mb-6'>
 									Ready to take control of your healthcare?
 								</h2>
 								<p className='text-lg text-muted-foreground mb-8'>
@@ -230,7 +228,7 @@ export default function Home() {
 									<Button
 										asChild
 										size='lg'
-										className='bg-emerald-600 text-white hover:bg-emerald-700'
+										className='bg-emerald-600 hover:bg-emerald-700'
 									>
 										<Link href='/sign-up'>Sign Up Now</Link>
 									</Button>

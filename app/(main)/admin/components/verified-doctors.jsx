@@ -111,9 +111,7 @@ export function VerifiedDoctors({ doctors }) {
 														<User className='h-5 w-5 text-emerald-400' />
 													</div>
 													<div>
-														<h3 className='font-medium text-white'>
-															{doctor.name}
-														</h3>
+														<h3 className='font-medium'>{doctor.name}</h3>
 														<p className='text-sm text-muted-foreground'>
 															{doctor.specialty} • {doctor.experience} years
 															experience
